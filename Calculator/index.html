@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+    <div class="Calculator">
+         <input type="text" readonly placeholder="0" id="display">
+
+         <button onclick="
+         calDisplay = '';
+         document.querySelector('#display').value =
+         calDisplay;
+         ">C</button>
+
+         <button onclick="
+         calDisplay = calDisplay + '1';
+         document.querySelector('#display').value =
+         calDisplay;
+         ">1</button>
+
+         <button onclick="
+         calDisplay = calDisplay + '2';
+         document.querySelector('#display').value =
+         calDisplay;
+         ">2</button>
+         
+         <button onclick="
+         calDisplay = calDisplay + '3';
+         document.querySelector('#display').value =
+         calDisplay;
+         ">3</button>
+
+         <button onclick="
+         calDisplay = calDisplay + '4';
+         document.querySelector('#display').value =
+         calDisplay;
+         ">4</button>
+
+         <button onclick="
+         calDisplay = calDisplay + '5';
+         document.querySelector('#display').value =
+         calDisplay;
+         ">5</button>
+
+         <button onclick="
+         calDisplay = calDisplay + '6';
+         document.querySelector('#display').value =
+         calDisplay;
+         ">6</button>
+
+         <button onclick="
+         calDisplay = calDisplay + '7';
+         document.querySelector('#display').value =
+         calDisplay;
+         ">7</button>
+         
+         <button onclick="
+         calDisplay = calDisplay + '8';
+         document.querySelector('#display').value =
+         calDisplay;
+         ">8</button>
+
+         <button onclick="
+         calDisplay = calDisplay + '9';
+         document.querySelector('#display').value =
+         calDisplay;
+         ">9</button>
+
+         <button onclick="
+         calDisplay = calDisplay + '0';
+         document.querySelector('#display').value =
+         calDisplay;
+         ">0</button>
+
+         <button onclick="
+         calDisplay = calDisplay + '+';
+         document.querySelector('#display').value =
+         calDisplay;
+         ">+</button>
+
+         <button onclick="
+         calDisplay = calDisplay + '-';
+         document.querySelector('#display').value =
+         calDisplay;
+         ">-</button>
+
+         <button onclick="
+         calDisplay = calDisplay + '*';
+         document.querySelector('#display').value =
+         calDisplay;
+         ">*</button>
+
+         <button onclick="
+         calDisplay = calDisplay + '/';
+         document.querySelector('#display').value =
+         calDisplay;
+         ">/</button>
+
+         <button onclick="
+         let result = eval(calDisplay);
+         calDisplay = result;
+         document.querySelector('#display').value =
+         calDisplay;
+         ">=</button>
+    </div>
+
+
+    <script src="./index.js"></script>
+</body>
+</html>

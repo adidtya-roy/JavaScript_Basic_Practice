@@ -33,6 +33,6 @@ Take a number. Print whether it is positive, negative or zero.
 *8.Login System*
 Suppose username = "admin", password = "1234".
 
-If the user gives both correct, then "Login Successful"
+If the user responds, then "Login successful"
 
-Otherwise "Invalid Credentials"
+Otherwise, "Invalid certificate"
